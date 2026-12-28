@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080609">
+<title>JX P4GE — Enter the Unknown</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader" class="screen">
+  <div class="loader-mark">JX<span>.</span></div><div class="loader-line"><i></i></div>
+  <p>INITIALIZING UNKNOWN SYSTEM</p><small id="loadPct">0%</small>
+</div>
+<div id="gate" class="screen hidden">
+  <div class="gate-grid"></div><div class="gate-card">
+    <div class="sigil">JX<span>P4GE</span></div><div class="eyebrow">RESTRICTED ACCESS // LEVEL 01</div>
+    <h1>THE GATE<br><em>IS CLOSED.</em></h1>
+    <p class="muted">A code is required to enter the unknown.</p>
+    <form id="passForm">
+      <label for="pass">ACCESS CODE</label>
+      <div class="pass-row"><input id="pass" type="password" inputmode="numeric" maxlength="12" placeholder="••••" autocomplete="off"><button class="enter" type="submit">UNLOCK ↗</button></div>
+      <p id="error" class="error" aria-live="polite"></p>
+    </form>
+    <div class="gate-foot"><span>JX SECURITY PROTOCOL</span><span>● SYSTEM ONLINE</span></div>
+  </div>
+</div>
+<div id="app" class="hidden">
+  <div class="noise"></div><div id="particles"></div><div id="cursor"></div><div id="cursorRing"></div>
+  <header><a class="brand" href="#home">JX<span>.</span><small>P4GE</small></a>
+    <nav id="nav"><a href="#home">HOME</a><a href="#games">GAMES</a><a href="#missions">MISSIONS</a><a href="#lore">THE LORE</a></nav>
+    <div class="head-actions"><button id="soundToggle" class="sound">♫ SOUND: OFF</button><button id="menuToggle" class="menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal"><div class="eyebrow"><b></b> YOU WERE NOT SUPPOSED TO FIND THIS</div>
+        <h1>WELCOME TO<br><span>THE</span> UNKNOWN<span class="red">.</span></h1>
+        <p class="intro">A hidden corner of the internet. Strange missions, secret signals, and games waiting in the dark. Your next move is yours.</p>
+        <div class="buttons"><a class="btn primary" href="#games">ENTER THE ARCADE <span>↗</span></a><a class="btn ghost" href="#lore">DISCOVER JX</a></div>
+        <div class="hero-meta"><span><i></i> SYSTEM ACTIVE</span><span>SECTOR 04 — UNKNOWN</span></div>
+      </div>
+      <div class="hero-art reveal"><div class="orbit o1"></div><div class="orbit o2"></div><div class="core"><div class="core-inner">JX</div></div><div class="crosshair">+</div><div class="art-label top">SIGNAL DETECTED</div><div class="art-label bottom">NO MAP. NO RULES.</div><div class="coordinates">35° 41' 22.8"N<br>UNKNOWN SECTOR</div></div>
+      <div class="vertical">JX P4GE / EST. 2026</div>
+    </section>
+    <div class="ticker"><div>PLAY THE UNKNOWN <b>✦</b> BREAK THE PATTERN <b>✦</b> FIND THE SIGNAL <b>✦</b> PLAY THE UNKNOWN <b>✦</b> BREAK THE PATTERN <b>✦</b> FIND THE SIGNAL <b>✦</b></div></div>
+    <section class="section" id="games"><div class="section-head reveal"><div><div class="eyebrow"><b></b> SELECT YOUR CHALLENGE</div><h2>THE <span>ARCADE</span></h2></div><p>Choose a mode. Beat your best score. The system is watching your progress.</p></div>
+      <div class="game-grid">
+        <article class="game-card reveal"><div class="game-art memory-art"><span>01</span><b>NEON<br>MEMORY</b><i>▦</i></div><div class="game-info"><div><h3>NEON MEMORY</h3><p>Remember the sequence. Repeat it. Don't blink.</p></div><button class="play" data-game="memory">PLAY ↗</button></div></article>
+        <article class="game-card reveal"><div class="game-art reaction-art"><span>02</span><b>REACTION<br>PROTOCOL</b><i>ϟ</i></div><div class="game-info"><div><h3>REACTION PROTOCOL</h3><p>Wait for the signal. Tap as fast as you can.</p></div><button class="play" data-game="reaction">PLAY ↗</button></div></article>
+        <article class="game-card reveal"><div class="game-art cipher-art"><span>03</span><b>CODE<br>BREAKER</b><i>⌘</i></div><div class="game-info"><div><h3>CODE BREAKER</h3><p>Crack the hidden four-digit combination.</p></div><button class="play" data-game="cipher">PLAY ↗</button></div></article>
+      </div>
+    </section>
+    <section class="mission" id="missions"><div class="mission-box reveal"><div class="eyebrow"><b></b> DAILY TRANSMISSION</div><div class="mission-layout"><div><h2>YOUR NEXT<br><span>MISSION.</span></h2><p>One challenge. One attempt at a time. Can you complete the protocol?</p><button class="btn primary" id="missionBtn">ACCEPT MISSION ↗</button></div><div class="mission-data"><div><small>MISSION ID</small><strong>JX-011</strong></div><div><small>DIFFICULTY</small><strong class="red">UNKNOWN</strong></div><div><small>STATUS</small><strong id="missionStatus">AWAITING AGENT</strong></div></div></div></div></section>
+    <section class="section lore" id="lore"><div class="lore-symbol reveal">JX<span>?</span></div><div class="lore-copy reveal"><div class="eyebrow"><b></b> FILE 000 — CLASSIFIED</div><h2>WHAT IS<br><span>JX P4GE?</span></h2><p>Some say it's an arcade. Others say it's a puzzle hidden in plain sight. JX P4GE is your digital base for mini-games, strange transmissions, and curious discoveries. Explore, experiment, and make your own story.</p><div class="file-line"><span>FILE STATUS</span><b>PARTIALLY DECLASSIFIED</b></div></div></section>
+  </main>
+  <footer><a class="brand" href="#home">JX<span>.</span><small>P4GE</small></a><span>© 2026 JX P4GE // STAY CURIOUS.</span><a href="#home">BACK TO TOP ↑</a></footer>
+</div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="close" id="closeModal">×</button><div class="eyebrow"><b></b> ARCADE MODULE</div><h2 id="modalTitle">GAME</h2><div id="gameBody"></div></div></div>
+<script src="script.js"></script>
+</body></html>
